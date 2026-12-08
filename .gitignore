@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+
+.vscode/
+.DS_Store
+Thumbs.db
